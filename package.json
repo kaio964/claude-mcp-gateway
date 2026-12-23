@@ -1,0 +1,13 @@
+{
+  "name": "claude-mcp-gateway",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@playwright/mcp": "latest",
+    "express": "latest"
+  }
+}
